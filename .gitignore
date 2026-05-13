@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pkl
+*.csv
+*.zip.ipynb_checkpoints/
+creditcard.csv
+creditcard.csv 
+app.zip 
+venv/ 
